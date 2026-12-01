@@ -1,0 +1,6 @@
+# cache and other artifacts produced by Lean's Lake build tool
+.lake/
+
+# ignore all inputs except examples
+inputs/*
+!inputs/*_example*
