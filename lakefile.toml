@@ -3,8 +3,12 @@ version = "0.1.0"
 defaultTargets = []
 
 [[lean_lib]]
-name = "Day01"
+name = "Lib.Utils"
 
 [[lean_exe]]
 name = "day01"
 root = "Lib.Day01"
+
+[[lean_exe]]
+name = "day02"
+root = "Lib.Day02"

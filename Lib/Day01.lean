@@ -1,11 +1,5 @@
-
-import Std.Data.HashMap
-
-def frequency {α} [BEq α] [Hashable α] (es: List α) : Std.HashMap α Nat :=
-  es.foldl (init := ∅) fun acc e =>
-    acc.alter e fun
-    | none => some 1
-    | some n => some (n + 1)
+module
+import Lib.Utils
 
 def sortByFrequency {α} [BEq α] [Hashable α] (cmp: Nat -> Nat -> Bool) (es: List α) : List α :=
   frequency es
