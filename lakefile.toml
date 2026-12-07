@@ -20,3 +20,7 @@ root = "Lib.Day03"
 [[lean_exe]]
 name = "day04"
 root = "Lib.Day04"
+
+[[lean_exe]]
+name = "day05"
+root = "Lib.Day05"
